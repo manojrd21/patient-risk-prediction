@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# virtual environment
+venv/
+
+# dataset
+data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# model files
+*.pkl
